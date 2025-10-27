@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DelegadosFuncionesLambda")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1c55702b4e1808189d633515099a99d406eaba5e")]
 [assembly: System.Reflection.AssemblyProductAttribute("DelegadosFuncionesLambda")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DelegadosFuncionesLambda")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
