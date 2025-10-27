@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TheMunra\\source\\repos\\DelegadosFuncionesLambda\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3415839A-0D8E-4146-8523-A84FF6A63258}|DelegadosFuncionesLambda\\DelegadosFuncionesLambda.csproj|c:\\users\\themunra\\source\\repos\\delegadosfuncioneslambda\\delegadosfuncioneslambda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3415839A-0D8E-4146-8523-A84FF6A63258}|DelegadosFuncionesLambda\\DelegadosFuncionesLambda.csproj|solutionrelative:delegadosfuncioneslambda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TheMunra\\source\\repos\\DelegadosFuncionesLambda\\DelegadosFuncionesLambda\\Program.cs",
+              "RelativeDocumentMoniker": "DelegadosFuncionesLambda\\Program.cs",
+              "ToolTip": "C:\\Users\\TheMunra\\source\\repos\\DelegadosFuncionesLambda\\DelegadosFuncionesLambda\\Program.cs",
+              "RelativeToolTip": "DelegadosFuncionesLambda\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T21:20:28.221Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
