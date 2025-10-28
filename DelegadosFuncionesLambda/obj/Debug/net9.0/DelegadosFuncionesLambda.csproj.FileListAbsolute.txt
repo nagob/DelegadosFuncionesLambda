@@ -7,9 +7,9 @@ C:\Users\TheMunra\source\repos\DelegadosFuncionesLambda\DelegadosFuncionesLambda
 C:\Users\TheMunra\source\repos\DelegadosFuncionesLambda\DelegadosFuncionesLambda\obj\Debug\net9.0\DelegadosFuncionesLambda.AssemblyInfoInputs.cache
 C:\Users\TheMunra\source\repos\DelegadosFuncionesLambda\DelegadosFuncionesLambda\obj\Debug\net9.0\DelegadosFuncionesLambda.AssemblyInfo.cs
 C:\Users\TheMunra\source\repos\DelegadosFuncionesLambda\DelegadosFuncionesLambda\obj\Debug\net9.0\DelegadosFuncionesLambda.csproj.CoreCompileInputs.cache
+C:\Users\TheMunra\source\repos\DelegadosFuncionesLambda\DelegadosFuncionesLambda\obj\Debug\net9.0\DelegadosFuncionesLambda.sourcelink.json
 C:\Users\TheMunra\source\repos\DelegadosFuncionesLambda\DelegadosFuncionesLambda\obj\Debug\net9.0\DelegadosFuncionesLambda.dll
 C:\Users\TheMunra\source\repos\DelegadosFuncionesLambda\DelegadosFuncionesLambda\obj\Debug\net9.0\refint\DelegadosFuncionesLambda.dll
 C:\Users\TheMunra\source\repos\DelegadosFuncionesLambda\DelegadosFuncionesLambda\obj\Debug\net9.0\DelegadosFuncionesLambda.pdb
 C:\Users\TheMunra\source\repos\DelegadosFuncionesLambda\DelegadosFuncionesLambda\obj\Debug\net9.0\DelegadosFuncionesLambda.genruntimeconfig.cache
 C:\Users\TheMunra\source\repos\DelegadosFuncionesLambda\DelegadosFuncionesLambda\obj\Debug\net9.0\ref\DelegadosFuncionesLambda.dll
-C:\Users\TheMunra\source\repos\DelegadosFuncionesLambda\DelegadosFuncionesLambda\obj\Debug\net9.0\DelegadosFuncionesLambda.sourcelink.json
